@@ -1,0 +1,6 @@
+{
+  "name": "LiveKick",
+  "description": "An elegant and high-fidelity live football scores application displaying real-time match fixtures, live statistics, events, and standings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
